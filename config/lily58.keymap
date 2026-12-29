@@ -10,6 +10,15 @@
 #include <dt-bindings/zmk/keys.h>
 
 / {
+    macros {
+        mm: mm {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp A &kp F &kp D &kp S &kp RET>;
+            label = "MM";
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
